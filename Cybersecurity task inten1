@@ -1,0 +1,81 @@
+Starting Nmap Scan...
+
+Nmap scan report for 192.168.1.1
+PORT     STATE SERVICE
+80/tcp   open  http
+443/tcp  open  https
+
+Nmap scan report for 192.168.1.5
+PORT     STATE SERVICE
+22/tcp   open  ssh
+139/tcp  open  netbios-ssn
+445/tcp  open  microsoft-ds
+
+Nmap done: 256 IP addresses scanned.
+
+
+# Findings & Security Notes
+
+1. Port 22 (SSH) open on 192.168.1.5  
+   - Risk: Brute-force attacks  
+   - Fix: Use strong passwords or disable SSH externally  
+
+2. Ports 80/443 (HTTP/HTTPS) open on 192.168.1.1  
+   - Risk: Web-based vulnerabilities  
+   - Fix: Update router firmware regularly  
+
+3. SMB ports 139, 445 open  
+   - Risk: Ransomware / SMB exploitation  
+   - Fix: Disable SMBv1, restrict sharing
+
+
+# CyberSecurity-Task1  
+Network Port Scanning Using Nmap  
+
+## 📌 Objective  
+Scan your local network to identify open ports and understand security exposure.
+
+---
+
+## 🛠 Tools Used  
+- Nmap  
+- Wireshark (optional)
+
+---
+
+## 📡 Commands Used  
+To run TCP SYN scan:  
+
+
+
+---
+
+## 📄 Files Included  
+- scan-results.txt  
+- findings.txt  
+- network_port_scanning_task.pdf  
+
+---
+
+## 📝 What I Learned  
+- How to identify local IP range  
+- How to perform SYN scan  
+- How open ports expose services  
+- Basic network reconnaissance skills  
+- How to document & submit cybersecurity tasks  
+
+---
+
+## 🧠 Interview Questions  
+
+### ✔ What is an open port?  
+A port that accepts incoming connections.
+
+### ✔ How does Nmap SYN scan work?  
+Sends SYN → If SYN/ACK received → port open.
+
+### ✔ Risks of open ports?  
+Attackers exploit services (SSH, HTTP, SMB).
+
+---
+
